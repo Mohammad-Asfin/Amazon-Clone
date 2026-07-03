@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Amazon Clone – Shop millions of products across Electronics, Fashion, Furniture, Beauty and more. Built as a front-end learning project.">
+    <meta name="keywords" content="Amazon, clone, shopping, electronics, fashion, furniture, HTML, CSS">
+    <meta name="author" content="Mohammad Asfin">
+    <meta property="og:title" content="Amazon Clone – Online Shopping">
+    <meta property="og:description" content="A front-end Amazon clone built with HTML & CSS featuring product categories, navigation, and a responsive footer.">
+    <meta property="og:type" content="website">
+    <title>Amazon Clone – Online Shopping</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER ===================== -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+
+            <!-- Logo -->
+            <div class="nav-logo border" id="nav-logo" title="Amazon Clone Home">
+                <div class="logo" role="img" aria-label="Amazon logo"></div>
+            </div>
+
+            <!-- Delivery Address -->
+            <div class="nav-address border" id="nav-address">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <p class="add-second">India</p>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="nav-search" id="nav-search" role="search">
+                <select class="search-select" aria-label="Search category" id="search-category">
+                    <option value="all">All</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="fashion">Fashion</option>
+                    <option value="furniture">Furniture</option>
+                    <option value="beauty">Beauty</option>
+                    <option value="toys">Toys</option>
+                    <option value="pets">Pet Care</option>
+                    <option value="health">Health</option>
+                </select>
+                <input
+                    type="search"
+                    placeholder="Search Amazon"
+                    class="search-input"
+                    id="search-input"
+                    aria-label="Search Amazon"
+                    autocomplete="off"
+                >
+                <button class="search-icon" id="search-btn" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <!-- Sign In -->
+            <div class="nav-signin border" id="nav-signin" role="button" tabindex="0" aria-label="Sign in to your account">
+                <p><span>Hello, sign in</span></p>
+                <p class="nav-second">Account &amp; Lists <i class="fa-solid fa-caret-down" aria-hidden="true"></i></p>
+            </div>
+
+            <!-- Returns & Orders -->
+            <div class="nav-return border" id="nav-return" role="button" tabindex="0">
+                <p><span>Returns</span></p>
+                <p class="nav-second">&amp; Orders</p>
+            </div>
+
+            <!-- Cart -->
+            <div class="nav-cart border" id="nav-cart" role="button" tabindex="0" aria-label="Shopping cart">
+                <div class="cart-wrapper">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+                <span class="cart-label">Cart</span>
+            </div>
+
+        </nav>
+
+        <!-- Secondary Panel -->
+        <div class="panel" id="panel">
+            <div class="panel-all border" id="panel-all" role="button" tabindex="0" aria-label="All categories menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                All
+            </div>
+            <div class="panel-ops" role="list">
+                <p role="listitem" tabindex="0">Today's Deals</p>
+                <p role="listitem" tabindex="0">Customer Service</p>
+                <p role="listitem" tabindex="0">Gift Cards</p>
+                <p role="listitem" tabindex="0">Sell</p>
+                <p role="listitem" tabindex="0">Registry</p>
+                <p role="listitem" tabindex="0">Prime</p>
+            </div>
+            <div class="panel-deals" id="panel-deals" role="button" tabindex="0">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                Shop deals in Electronics
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero-section" id="hero-section" aria-label="Hero banner">
+        <div class="hero-msg" id="hero-msg">
+            <p>
+                You are on <strong>amazon.com</strong>. You can also shop on Amazon India for millions of products with fast local delivery.
+                <a href="https://www.amazon.in" target="_blank" rel="noopener" id="amazon-in-link">Click here to go to amazon.in.</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- ===================== SHOP SECTION ===================== -->
+    <main class="shop-section" id="shop-section" aria-label="Product categories">
+
+        <article class="box" id="box-clothes" tabindex="0">
+            <div class="box-content">
+                <h2>Clothes</h2>
+                <div class="box-img" style="background-image: url('box1_image.jpg');" role="img" aria-label="Clothing category"></div>
+                <p class="see-more" id="see-more-clothes">See more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+        </article>
+
+        <article class="box" id="box-health" tabindex="0">
+            <div class="box-content">
+                <h2>Health &amp; Personal Care</h2>
+                <div class="box-img" style="background-image: url('box2_image.jpg');" role="img" aria-label="Health and personal care category"></div>
+                <p class="see-more" id="see-more-health">See more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+        </article>
+
+        <article class="box" id="box-furniture" tabindex="0">
+            <div class="box-content">
+                <h2>Furniture</h2>
+                <div class="box-img" style="background-image: url('box3_image.jpg');" role="img" aria-label="Furniture category"></div>
+                <p class="see-more" id="see-more-furniture">See more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+        </article>
+
+        <article class="box" id="box-electronics" tabindex="0">
+            <div class="box-content">
+                <h2>Electronics</h2>
+                <div class="box-img" style="background-image: url('box4_image.jpg');" role="img" aria-label="Electronics category"></div>
+                <p class="see-more" id="see-more-electronics">See more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+        </article>
+
+        <article class="box" id="box-beauty" tabindex="0">
+            <div class="box-content">
+                <h2>Beauty Picks</h2>
+                <div class="box-img" style="background-image: url('box5_image.jpg');" role="img" aria-label="Beauty picks category"></div>
+                <p class="see-more" id="see-more-beauty">See more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+        </article>
+
+        <article class="box" id="box-petcare" tabindex="0">
+            <div class="box-content">
+                <h2>Pet Care</h2>
+                <div class="box-img" style="background-image: url('box6_image.jpg');" role="img" aria-label="Pet care category"></div>
+                <p class="see-more" id="see-more-petcare">See more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+        </article>
+
+        <article class="box" id="box-toys" tabindex="0">
+            <div class="box-content">
+                <h2>New Arrival in Toys</h2>
+                <div class="box-img" style="background-image: url('box7_image.jpg');" role="img" aria-label="New arrival toys category"></div>
+                <p class="see-more" id="see-more-toys">See more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+        </article>
+
+        <article class="box" id="box-fashion" tabindex="0">
+            <div class="box-content">
+                <h2>Discover Fashion Trends</h2>
+                <div class="box-img" style="background-image: url('box8_image.jpg');" role="img" aria-label="Fashion trends category"></div>
+                <p class="see-more" id="see-more-fashion">See more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <!-- Back to Top -->
+        <div class="foot-panel1" id="back-to-top-banner" role="button" tabindex="0" aria-label="Back to top">
+            Back to top
+        </div>
+
+        <!-- Footer Links -->
+        <div class="foot-panel2">
+            <ul>
+                <li><p class="footer-heading">Get to Know Us</p></li>
+                <li><a href="#" id="footer-careers">Careers</a></li>
+                <li><a href="#" id="footer-blog">Blog</a></li>
+                <li><a href="#" id="footer-about">About Amazon</a></li>
+                <li><a href="#" id="footer-investor">Investor Relations</a></li>
+                <li><a href="#" id="footer-devices">Amazon Devices</a></li>
+                <li><a href="#" id="footer-science">Amazon Science</a></li>
+            </ul>
+
+            <ul>
+                <li><p class="footer-heading">Make Money with Us</p></li>
+                <li><a href="#" id="footer-sell">Sell products on Amazon</a></li>
+                <li><a href="#" id="footer-sell-business">Sell on Amazon Business</a></li>
+                <li><a href="#" id="footer-sell-apps">Sell apps on Amazon</a></li>
+                <li><a href="#" id="footer-affiliate">Become an Affiliate</a></li>
+                <li><a href="#" id="footer-advertise">Advertise Your Products</a></li>
+                <li><a href="#" id="footer-publish">Self-Publish with Us</a></li>
+                <li><a href="#" id="footer-hub">Host an Amazon Hub</a></li>
+            </ul>
+
+            <ul>
+                <li><p class="footer-heading">Amazon Payment Products</p></li>
+                <li><a href="#" id="footer-card">Amazon Business Card</a></li>
+                <li><a href="#" id="footer-points">Shop with Points</a></li>
+                <li><a href="#" id="footer-reload">Reload Your Balance</a></li>
+                <li><a href="#" id="footer-currency">Amazon Currency Converter</a></li>
+            </ul>
+
+            <ul>
+                <li><p class="footer-heading">Let Us Help You</p></li>
+                <li><a href="#" id="footer-covid">Amazon and COVID-19</a></li>
+                <li><a href="#" id="footer-account">Your Account</a></li>
+                <li><a href="#" id="footer-orders">Your Orders</a></li>
+                <li><a href="#" id="footer-shipping">Shipping Rates &amp; Policies</a></li>
+                <li><a href="#" id="footer-returns">Returns &amp; Replacements</a></li>
+                <li><a href="#" id="footer-content">Manage Your Content and Devices</a></li>
+                <li><a href="#" id="footer-assistant">Amazon Assistant</a></li>
+                <li><a href="#" id="footer-help">Help</a></li>
+            </ul>
+        </div>
+
+        <!-- Footer Logo -->
+        <div class="foot-panel3">
+            <div class="logo" role="img" aria-label="Amazon logo"></div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="foot-panel4">
+            <div class="pages">
+                <a href="#" id="footer-conditions">Conditions of Use &amp; Sale</a>
+                <a href="#" id="footer-privacy">Privacy Notice</a>
+                <a href="#" id="footer-ads-privacy">Your Ads Privacy Choices</a>
+                <p class="copyright">&copy; 1996–2024, Amazon.com, Inc. or its affiliates</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== BACK TO TOP BUTTON ===================== -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top" title="Back to top">
+        <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
